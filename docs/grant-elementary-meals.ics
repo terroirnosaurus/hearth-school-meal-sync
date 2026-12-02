@@ -412,7 +412,7 @@ DTEND;VALUE=DATE:20261201
 SUMMARY:🍗 Lunch: Chicken Tenders or Plant-Based Kickin' Tenders
 DESCRIPTION:Lunch: Chicken Tenders or Plant-Based Kickin' Tenders\nVegetabl
  es: Salad Bar with Garbanzo Beans\nFruit: Fresh Apples\, Fresh Orange Wedg
- es\nGrains: Pretzel Goldfish
+ es\nGrains: Artisan Dinner Roll
 CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -477,8 +477,8 @@ DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:🍝 Lunch: Pesto Pasta with Chicken or Pesto Pasta
 DESCRIPTION:Lunch: Pesto Pasta with Chicken or Pesto Pasta\nVegetables: Sal
- ad Bar with Garbanzo Beans\nFruit: Mandarin Oranges\, Kiwi\nGrains: Whole-
- Grain Artisan Roll
+ ad Bar with Garbanzo Beans\nFruit: Fresh Apples\, Fresh Pears\nGrains: Pre
+ tzel Goldfish
 CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -488,8 +488,8 @@ DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:🍦 Breakfast: Vanilla Yogurt and Granola
-DESCRIPTION:Breakfast: Vanilla Yogurt and Granola\nFruit: Mandarin Oranges\
- , Kiwi
+DESCRIPTION:Breakfast: Vanilla Yogurt and Granola\nFruit: Fresh Orange Wedg
+ es\, Fresh Pears
 CATEGORIES:Breakfast
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -590,8 +590,8 @@ DTEND;VALUE=DATE:20261211
 SUMMARY:🍚 Lunch: Sweet & Sour Chicken and Rice or Plant-Based Sweet & So
  ur Chik'n with Rice
 DESCRIPTION:Lunch: Sweet & Sour Chicken and Rice or Plant-Based Sweet & Sou
- r Chik'n with Rice\nVegetables: Salad Bar with Kidney Beans\nFruit: Fresh 
- Orange Wedges\, Fresh Pears
+ r Chik'n with Rice\nVegetables: Salad Bar with Kidney Beans\nFruit: Kiwi\,
+  Mandarin Oranges
 CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
