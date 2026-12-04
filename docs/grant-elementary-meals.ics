@@ -523,7 +523,7 @@ DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:🍔 Lunch: Cheeseburger or Plant-Based Burger w/ Cheese
 DESCRIPTION:Lunch: Cheeseburger or Plant-Based Burger w/ Cheese\nVegetables
- : Salad Bar with Kidney Beans\nFruit: Fresh Apples\, Mandarin Oranges
+ : Salad Bar with Kidney Beans\nFruit: Fresh Apples\, Fresh Orange Wedges
 CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -533,8 +533,8 @@ DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:🥞 Breakfast: Mini Maple Pancakes
-DESCRIPTION:Breakfast: Mini Maple Pancakes\nFruit: Fresh Apples\, Mandarin 
- Oranges
+DESCRIPTION:Breakfast: Mini Maple Pancakes\nFruit: Fresh Apples\, Fresh Ora
+ nge Wedges
 CATEGORIES:Breakfast
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -614,8 +614,8 @@ DTEND;VALUE=DATE:20261212
 SUMMARY:🍕 Lunch: Cheese French Bread Pizza or Pepperoni French Bread Piz
  za
 DESCRIPTION:Lunch: Cheese French Bread Pizza or Pepperoni French Bread Pizz
- a\nVegetables: Salad Bar with Kidney Beans\nFruit: Fresh Apples\, Mandarin
-  Oranges
+ a\nVegetables: Salad Bar with Kidney Beans\nFruit: Fresh Apples\, Fresh Or
+ ange Wedges
 CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -649,7 +649,7 @@ DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:🍳 Breakfast: Egg & Cheese Breakfast Scrambler
 DESCRIPTION:Breakfast: Egg & Cheese Breakfast Scrambler\nFruit: Fresh Apple
- s\, Mandarin Oranges
+ s\, Fresh Orange Wedges
 CATEGORIES:Breakfast
 TRANSP:TRANSPARENT
 END:VEVENT
