@@ -1166,7 +1166,7 @@ DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🫓 Lunch: Chicken and Cheese Quesadilla or Cheese Quesadilla
 DESCRIPTION:Lunch: Chicken and Cheese Quesadilla or Cheese Quesadilla\nVege
- tables: Salad Bar with Garbanzo Beans\nFruit: Fresh Bananas\, Fresh Apples
+ tables: Salad Bar with Garbanzo Beans\nFruit: Fresh Bananas\, Fresh Pears
 CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1176,8 +1176,8 @@ DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🥯 Breakfast: Whole Wheat Bagel
-DESCRIPTION:Breakfast: Whole Wheat Bagel\nFruit: Fresh Bananas\, Fresh Appl
- es
+DESCRIPTION:Breakfast: Whole Wheat Bagel\nFruit: Fresh Bananas\, Fresh Pear
+ s
 CATEGORIES:Breakfast
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1189,7 +1189,7 @@ DTEND;VALUE=DATE:20261218
 SUMMARY:🍗 Lunch: Chicken Drumstick or Plant-Based Kickin' Tenders
 DESCRIPTION:Lunch: Chicken Drumstick or Plant-Based Kickin' Tenders\nVegeta
  bles: Salad Bar with Garbanzo Beans\, Mashed Potatoes\nFruit: Fresh Orange
-  Wedges\, Fresh Pears\nGrains: Whole-Grain Artisan Roll
+  Wedges\, Fresh Apples\nGrains: Whole-Grain Artisan Roll
 CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
