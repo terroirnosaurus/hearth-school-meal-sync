@@ -25,881 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-10-01-breakfast@school-meal-sync
-DTSTAMP:20261001T000000Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:🧁 Breakfast: Mantecada Muffin
-DESCRIPTION:Breakfast: Mantecada Muffin\nFruit: Sonoma County Apples\, Loca
- lly Grown Pears
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-01-lunch@school-meal-sync
-DTSTAMP:20261001T000000Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:🍽️ Lunch: Cheese Lasagna
-DESCRIPTION:Lunch: Cheese Lasagna\nVegetables: Salad Bar with Kidney Beans\
- nFruit: Fresh Bananas\, Fresh Orange Wedges
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-02-breakfast@school-meal-sync
-DTSTAMP:20261002T000000Z
-DTSTART;VALUE=DATE:20261002
-DTEND;VALUE=DATE:20261003
-SUMMARY:🍦 Breakfast: Vanilla Yogurt and Granola
-DESCRIPTION:Breakfast: Vanilla Yogurt and Granola\nFruit: Fresh Bananas\, O
- range Tangerine Juice
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-02-lunch@school-meal-sync
-DTSTAMP:20261002T000000Z
-DTSTART;VALUE=DATE:20261002
-DTEND;VALUE=DATE:20261003
-SUMMARY:🍞 Lunch: Cheese Breadsticks
-DESCRIPTION:Lunch: Cheese Breadsticks\nVegetables: Salad Bar with Garbanzo 
- Beans\nFruit: Sonoma County Apples\, Fresh Pears
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-05-breakfast@school-meal-sync
-DTSTAMP:20261005T000000Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-SUMMARY:🍞 Breakfast: Lemon Breakfast Bread
-DESCRIPTION:Breakfast: Lemon Breakfast Bread\nFruit: Fresh Apples\, Fresh P
- ears
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-05-lunch@school-meal-sync
-DTSTAMP:20261005T000000Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-SUMMARY:🍔 Lunch: Cheeseburger or Plant-Based Burger w/ Cheese
-DESCRIPTION:Lunch: Cheeseburger or Plant-Based Burger w/ Cheese\nVegetables
- : Salad Bar\nFruit: Kiwi\, Fresh Apples
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-06-breakfast@school-meal-sync
-DTSTAMP:20261006T000000Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-SUMMARY:🌮 Breakfast: Egg & Cheese Breakfast Taco
-DESCRIPTION:Breakfast: Egg & Cheese Breakfast Taco\nFruit: Kiwi\, Fresh App
- les
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-06-lunch@school-meal-sync
-DTSTAMP:20261006T000000Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-SUMMARY:🧇 Lunch: Chicken Drumstick & Waffle or Kickin' Tenders and Waffl
- e
-DESCRIPTION:Lunch: Chicken Drumstick & Waffle or Kickin' Tenders and Waffle
- \nVegetables: Salad Bar with Kidney Beans\nFruit: Fresh Orange Wedges\, Lo
- cally Grown Pears
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-07-breakfast@school-meal-sync
-DTSTAMP:20261007T000000Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-SUMMARY:🥣 Breakfast: Assorted Cereal
-DESCRIPTION:Breakfast: Assorted Cereal\nFruit: Fresh Orange Wedges\, Locall
- y Grown Pears
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-07-lunch@school-meal-sync
-DTSTAMP:20261007T000000Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-SUMMARY:🍞 Lunch: Garlic Cheese French Bread
-DESCRIPTION:Lunch: Garlic Cheese French Bread\nVegetables: Baby Carrots\, C
- orn Niblets\nFruit: Fresh Bananas\, Sonoma County Apples
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-08-breakfast@school-meal-sync
-DTSTAMP:20261008T000000Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-SUMMARY:🥣 Breakfast: Strawberry Oatmeal Bar
-DESCRIPTION:Breakfast: Strawberry Oatmeal Bar\nFruit: Fresh Bananas\, Sonom
- a County Apples
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-08-lunch@school-meal-sync
-DTSTAMP:20261008T000000Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-SUMMARY:🍚 Lunch: Teriyaki Chicken & Rice or Plant-Based Teriyaki Chik'n 
- with Rice
-DESCRIPTION:Lunch: Teriyaki Chicken & Rice or Plant-Based Teriyaki Chik'n w
- ith Rice\nVegetables: Salad Bar with Kidney Beans\nFruit: Fresh Orange Wed
- ges\, Fresh Pears
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-09-breakfast@school-meal-sync
-DTSTAMP:20261009T000000Z
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261010
-SUMMARY:🥣 Breakfast: Apple Empanada
-DESCRIPTION:Breakfast: Apple Empanada\nFruit: Fresh Orange Wedges\, Fresh P
- ears
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-09-lunch@school-meal-sync
-DTSTAMP:20261009T000000Z
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261010
-SUMMARY:🍽️ Lunch: Chicken Enchilada Empanada or Black Bean & Cheese Em
- panada
-DESCRIPTION:Lunch: Chicken Enchilada Empanada or Black Bean & Cheese Empana
- da\nVegetables: Salad Bar with Kidney Beans\nFruit: Fresh Orange Wedges\, 
- Fresh Apples
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-12-no-school@school-meal-sync
-DTSTAMP:20261012T000000Z
-DTSTART;VALUE=DATE:20261012
-DTEND;VALUE=DATE:20261013
-SUMMARY:🏠 No School Meals: Professional Development Day
-CATEGORIES:No School
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-13-breakfast@school-meal-sync
-DTSTAMP:20261013T000000Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-SUMMARY:🧇 Breakfast: Vanilla Liege Waffle
-DESCRIPTION:Breakfast: Vanilla Liege Waffle\nFruit: Fresh Orange Wedges\, F
- resh Apples\nMisc.: Mozzarella String Cheese
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-13-lunch@school-meal-sync
-DTSTAMP:20261013T000000Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-SUMMARY:🍽️ Lunch: Meatball Sub or Meatless Meatball Sub
-DESCRIPTION:Lunch: Meatball Sub or Meatless Meatball Sub\nVegetables: Salad
-  Bar\nFruit: Fresh Pears\, Fresh Apples
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-14-breakfast@school-meal-sync
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-SUMMARY:🥣 Breakfast: Assorted Cereal
-DESCRIPTION:Breakfast: Assorted Cereal\nFruit: Fresh Pears\, Fresh Apples
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-14-lunch@school-meal-sync
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-SUMMARY:🌮 Lunch: Chicken Taquitos or Bean Taquitos
-DESCRIPTION:Lunch: Chicken Taquitos or Bean Taquitos\nVegetables: Baby Carr
- ots\, Corn Niblets\, Mild Salsa\nFruit: Fresh Bananas\, Fresh Pears
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-15-breakfast@school-meal-sync
-DTSTAMP:20261015T000000Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-SUMMARY:🧁 Breakfast: Banana Muffin
-DESCRIPTION:Breakfast: Banana Muffin\nFruit: Fresh Bananas\, Fresh Pears
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-15-lunch@school-meal-sync
-DTSTAMP:20261015T000000Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-SUMMARY:🍝 Lunch: Pesto Pasta with Chicken or Pesto Pasta
-DESCRIPTION:Lunch: Pesto Pasta with Chicken or Pesto Pasta\nVegetables: Sal
- ad Bar with Pinto Beans\nFruit: Fresh Orange Wedges\, Sonoma County Apples
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-16-breakfast@school-meal-sync
-DTSTAMP:20261016T000000Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-SUMMARY:🍞 Breakfast: Pumpkin Bread Slice
-DESCRIPTION:Breakfast: Pumpkin Bread Slice\nFruit: Fresh Orange Wedges\, So
- noma County Apples
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-16-lunch@school-meal-sync
-DTSTAMP:20261016T000000Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-SUMMARY:🍕 Lunch: Pepperoni Pizza Calzone or Cheese Pizza Calzone
-DESCRIPTION:Lunch: Pepperoni Pizza Calzone or Cheese Pizza Calzone\nVegetab
- les: Salad Bar with Pinto Beans\nFruit: Fresh Orange Wedges\, Fresh Pears
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-19-breakfast@school-meal-sync
-DTSTAMP:20261019T000000Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-SUMMARY:🥞 Breakfast: Pancakes
-DESCRIPTION:Breakfast: Pancakes\nFruit: Fresh Orange Wedges\, Locally Grown
-  Pears\nMisc.: Mozzarella String Cheese
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-19-lunch@school-meal-sync
-DTSTAMP:20261019T000000Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-SUMMARY:🍔 Lunch: Hamburger or Vegan Burger
-DESCRIPTION:Lunch: Hamburger or Vegan Burger\nVegetables: Salad Bar with Ki
- dney Beans\nFruit: Kiwi\, Fresh Apples
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-20-breakfast@school-meal-sync
-DTSTAMP:20261020T000000Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-SUMMARY:🥯 Breakfast: Whole Wheat Bagel
-DESCRIPTION:Breakfast: Whole Wheat Bagel\nFruit: Kiwi\, Sonoma County Apple
- s
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-20-lunch@school-meal-sync
-DTSTAMP:20261020T000000Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-SUMMARY:🥪 Lunch: Chicken Parmesan Sandwich or Rebellyous Kickin' Parmesa
- n Sandwich (Plant-based)
-DESCRIPTION:Lunch: Chicken Parmesan Sandwich or Rebellyous Kickin' Parmesan
-  Sandwich (Plant-based)\nVegetables: Salad Bar with Kidney Beans\nFruit: F
- resh Orange Wedges
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-21-breakfast@school-meal-sync
-DTSTAMP:20261021T000000Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-SUMMARY:🥣 Breakfast: Assorted Cereal
-DESCRIPTION:Breakfast: Assorted Cereal\nFruit: Fresh Orange Wedges\, Locall
- y Grown Pears
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-21-lunch@school-meal-sync
-DTSTAMP:20261021T000000Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-SUMMARY:🫓 Lunch: Cheese Quesadilla
-DESCRIPTION:Lunch: Cheese Quesadilla\nVegetables: Celery Sticks\, Baby Carr
- ots\, Hummus Cup\nFruit: Fresh Bananas\, Sonoma County Apples
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-22-breakfast@school-meal-sync
-DTSTAMP:20261022T000000Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-SUMMARY:🍦 Breakfast: Vanilla Yogurt and Granola
-DESCRIPTION:Breakfast: Vanilla Yogurt and Granola\nFruit: Fresh Bananas\, S
- onoma County Apples
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-22-lunch@school-meal-sync
-DTSTAMP:20261022T000000Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-SUMMARY:🍚 Lunch: Sweet & Sour Chicken and Rice or Plant-Based Sweet & So
- ur Chik'n with Rice
-DESCRIPTION:Lunch: Sweet & Sour Chicken and Rice or Plant-Based Sweet & Sou
- r Chik'n with Rice\nVegetables: Salad Bar with Kidney Beans\nFruit: Fresh 
- Orange Wedges\, Locally Grown Pears
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-23-breakfast@school-meal-sync
-DTSTAMP:20261023T000000Z
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-SUMMARY:🥪 Breakfast: Ham and Swiss Cheese Croissant
-DESCRIPTION:Breakfast: Ham and Swiss Cheese Croissant\nFruit: Fresh Orange 
- Wedges\, Locally Grown Pears
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-23-lunch@school-meal-sync
-DTSTAMP:20261023T000000Z
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-SUMMARY:🍕 Lunch: Cheese Pizza Wedge
-DESCRIPTION:Lunch: Cheese Pizza Wedge\nVegetables: Salad Bar with Kidney Be
- ans\nFruit: Sonoma County Apples\, Fresh Plum
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-26-breakfast@school-meal-sync
-DTSTAMP:20261026T000000Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-SUMMARY:🧇 Breakfast: Maple Liege Waffle
-DESCRIPTION:Breakfast: Maple Liege Waffle\nFruit: Sonoma County Apples\, Fr
- esh Plum
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-26-lunch@school-meal-sync
-DTSTAMP:20261026T000000Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-SUMMARY:🍗 Lunch: Chicken Drumstick or Plant-Based Kickin' Tenders
-DESCRIPTION:Lunch: Chicken Drumstick or Plant-Based Kickin' Tenders\nVegeta
- bles: Salad Bar with Garbanzo Beans\nFruit: Fresh Apples\, Fresh Orange We
- dges\nGrains: Whole-Grain Artisan Roll
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-27-breakfast@school-meal-sync
-DTSTAMP:20261027T000000Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-SUMMARY:🥪 Breakfast: Egg & Cheese English Muffin Sandwich
-DESCRIPTION:Breakfast: Egg & Cheese English Muffin Sandwich\nFruit: Fresh A
- pples\, Fresh Orange Wedges
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-27-lunch@school-meal-sync
-DTSTAMP:20261027T000000Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-SUMMARY:🌮 Lunch: Turkey Taco Nachos or Nachos with Beans
-DESCRIPTION:Lunch: Turkey Taco Nachos or Nachos with Beans\nVegetables: Sal
- ad Bar with Garbanzo Beans\, Mild Salsa\nFruit: Fresh Orange Wedges\, Asia
- n Pear from Earthseed Farm
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-28-breakfast@school-meal-sync
-DTSTAMP:20261028T000000Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-SUMMARY:🥣 Breakfast: Assorted Cereal
-DESCRIPTION:Breakfast: Assorted Cereal\nFruit: Fresh Orange Wedges\, FEED S
- onoma Seasonal Special - Asian Pears
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-28-lunch@school-meal-sync
-DTSTAMP:20261028T000000Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-SUMMARY:🌯 Lunch: Bean & Cheese Burrito or Chicken\, Cheese & Rice Burrit
- o
-DESCRIPTION:Lunch: Bean & Cheese Burrito or Chicken\, Cheese & Rice Burrito
- \nVegetables: Baby Carrots\, Corn Niblets\nFruit: Fresh Bananas\, Sonoma C
- ounty Apples
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-29-breakfast@school-meal-sync
-DTSTAMP:20261029T000000Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-SUMMARY:🧁 Breakfast: Sunrise Muffin
-DESCRIPTION:Breakfast: Sunrise Muffin\nFruit: Fresh Bananas\, Sonoma County
-  Apples
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-29-lunch@school-meal-sync
-DTSTAMP:20261029T000000Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-SUMMARY:🍝 Lunch: Pasta with Meat Sauce or Pasta with Marinara Sauce
-DESCRIPTION:Lunch: Pasta with Meat Sauce or Pasta with Marinara Sauce\nVege
- tables: Salad Bar with Garbanzo Beans\nFruit: Fresh Apples\, Fresh Pears
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-30-breakfast@school-meal-sync
-DTSTAMP:20261030T000000Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-SUMMARY:🍞 Breakfast: Banana Bread Slice
-DESCRIPTION:Breakfast: Banana Bread Slice\nFruit: Fresh Apples\, Very Berry
-  Juice
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-30-lunch@school-meal-sync
-DTSTAMP:20261030T000000Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-SUMMARY:🍞 Lunch: Cheese Breadsticks
-DESCRIPTION:Lunch: Cheese Breadsticks\nVegetables: Salad Bar with Garbanzo 
- Beans\nFruit: Fresh Orange Wedges\, Fresh Pears
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-02-breakfast@school-meal-sync
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-SUMMARY:🍞 Breakfast: Lemon Breakfast Bread
-DESCRIPTION:Breakfast: Lemon Breakfast Bread\nFruit: Fresh Orange Wedges\, 
- Fresh Pears
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-02-lunch@school-meal-sync
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-SUMMARY:🍔 Lunch: Cheeseburger or Plant-Based Burger w/ Cheese
-DESCRIPTION:Lunch: Cheeseburger or Plant-Based Burger w/ Cheese\nVegetables
- : Salad Bar with Kidney Beans\nFruit: Fresh Apples\, Fresh Plum
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-03-breakfast@school-meal-sync
-DTSTAMP:20261103T000000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:🌮 Breakfast: Egg & Cheese Breakfast Taco
-DESCRIPTION:Breakfast: Egg & Cheese Breakfast Taco\nFruit: Fresh Apples\, F
- resh Plum
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-03-lunch@school-meal-sync
-DTSTAMP:20261103T000000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:🥪 Lunch: Grilled Cheese Sandwich or BBQ Beef Rib Sandwich
-DESCRIPTION:Lunch: Grilled Cheese Sandwich or BBQ Beef Rib Sandwich\nVegeta
- bles: Salad Bar with Kidney Beans\nFruit: Fresh Orange Wedges\, Fresh Pear
- s
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-04-breakfast@school-meal-sync
-DTSTAMP:20261104T000000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:🥣 Breakfast: Assorted Cereal
-DESCRIPTION:Breakfast: Assorted Cereal\nFruit: Fresh Orange Wedges\, Fresh 
- Pears
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-04-lunch@school-meal-sync
-DTSTAMP:20261104T000000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:🫓 Lunch: Cheese & Green Chile Tamale or Chicken Tamale
-DESCRIPTION:Lunch: Cheese & Green Chile Tamale or Chicken Tamale\nVegetable
- s: Baby Carrots\, Corn Niblets\nFruit: Fresh Bananas\, Fresh Apples
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-05-breakfast@school-meal-sync
-DTSTAMP:20261105T000000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:🥣 Breakfast: Strawberry Oatmeal Bar
-DESCRIPTION:Breakfast: Strawberry Oatmeal Bar\nFruit: Fresh Bananas\, Fresh
-  Apples
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-05-lunch@school-meal-sync
-DTSTAMP:20261105T000000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:🍚 Lunch: Orange Chicken & Rice or Plant-Based Sweet & Sour Chik'
- n with Rice
-DESCRIPTION:Lunch: Orange Chicken & Rice or Plant-Based Sweet & Sour Chik'n
-  with Rice\nVegetables: Salad Bar with Kidney Beans\nFruit: Fresh Orange W
- edges\, Kiwi
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-06-breakfast@school-meal-sync
-DTSTAMP:20261106T000000Z
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
-SUMMARY:🥯 Breakfast: Whole Wheat Bagel
-DESCRIPTION:Breakfast: Whole Wheat Bagel\nFruit: Fresh Orange Wedges\, Kiwi
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-06-lunch@school-meal-sync
-DTSTAMP:20261106T000000Z
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
-SUMMARY:🍕 Lunch: Cheese French Bread Pizza or Pepperoni French Bread Piz
- za
-DESCRIPTION:Lunch: Cheese French Bread Pizza or Pepperoni French Bread Pizz
- a\nVegetables: Salad Bar with Kidney Beans\nFruit: Fresh Apples\, Fresh Pe
- ars
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-09-breakfast@school-meal-sync
-DTSTAMP:20261109T000000Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261110
-SUMMARY:🧇 Breakfast: Maple Belgian Waffle
-DESCRIPTION:Breakfast: Maple Belgian Waffle\nFruit: Fresh Apples\, Fresh Pe
- ars
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-09-lunch@school-meal-sync
-DTSTAMP:20261109T000000Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261110
-SUMMARY:🍔 Lunch: Breaded Chicken Burger or Rebellyous Kickin' Sandwich (
- Plant-based)
-DESCRIPTION:Lunch: Breaded Chicken Burger or Rebellyous Kickin' Sandwich (P
- lant-based)\nVegetables: Salad Bar with Garbanzo Beans\nFruit: Fresh Orang
- e Wedges\, Fresh Apples
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-10-breakfast@school-meal-sync
-DTSTAMP:20261110T000000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:🧁 Breakfast: Banana Muffin
-DESCRIPTION:Breakfast: Banana Muffin\nFruit: Fresh Orange Wedges\, Fresh Ap
- ples
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-10-lunch@school-meal-sync
-DTSTAMP:20261110T000000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:🫓 Lunch: Birria and Cheese Pupusa or Bean and Cheese Pupusa
-DESCRIPTION:Lunch: Birria and Cheese Pupusa or Bean and Cheese Pupusa\nVege
- tables: Salad Bar with Garbanzo Beans\, Corn Niblets\nFruit: Fresh Apples\
- , Fresh Pears
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-11-no-school@school-meal-sync
-DTSTAMP:20261111T000000Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:🏠 No School Meals: Veterans Day
-CATEGORIES:No School
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-12-breakfast@school-meal-sync
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:🥣 Breakfast: Assorted Cereal
-DESCRIPTION:Breakfast: Assorted Cereal\nFruit: Fresh Apples\, Fresh Pears
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-12-lunch@school-meal-sync
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:🍝 Lunch: Mac & Cheese or Hot Dog
-DESCRIPTION:Lunch: Mac & Cheese or Hot Dog\nVegetables: Salad Bar with Garb
- anzo Beans\nFruit: Fresh Bananas\, Fresh Orange Wedges
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-13-breakfast@school-meal-sync
-DTSTAMP:20261113T000000Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:🍦 Breakfast: Vanilla Yogurt and Granola
-DESCRIPTION:Breakfast: Vanilla Yogurt and Granola\nFruit: Fresh Bananas\, F
- resh Orange Wedges
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-13-lunch@school-meal-sync
-DTSTAMP:20261113T000000Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:🍞 Lunch: Cheese Breadsticks
-DESCRIPTION:Lunch: Cheese Breadsticks\nVegetables: Salad Bar with Garbanzo 
- Beans\nFruit: Fresh Apples\, Fresh Pears
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-16-breakfast@school-meal-sync
-DTSTAMP:20261116T000000Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
-SUMMARY:🧁 Breakfast: Blueberry Muffin
-DESCRIPTION:Breakfast: Blueberry Muffin\nFruit: Fresh Apples\, Fresh Pears
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-16-lunch@school-meal-sync
-DTSTAMP:20261116T000000Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
-SUMMARY:🍚 Lunch: Teriyaki Chicken & Rice or Plant-Based Teriyaki Chik'n 
- with Rice
-DESCRIPTION:Lunch: Teriyaki Chicken & Rice or Plant-Based Teriyaki Chik'n w
- ith Rice\nVegetables: Salad Bar with Kidney Beans\nFruit: Fresh Orange Wed
- ges\, Kiwi
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-17-breakfast@school-meal-sync
-DTSTAMP:20261117T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-SUMMARY:🥞 Breakfast: Mini Maple Pancakes
-DESCRIPTION:Breakfast: Mini Maple Pancakes\nFruit: Fresh Orange Wedges\, Ki
- wi
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-17-lunch@school-meal-sync
-DTSTAMP:20261117T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-SUMMARY:🍽️ Lunch: Black Bean & Cheese Empanada
-DESCRIPTION:Lunch: Black Bean & Cheese Empanada\nVegetables: Salad Bar with
-  Kidney Beans\nFruit: Fresh Apples\, Fresh Pears
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-18-breakfast@school-meal-sync
-DTSTAMP:20261118T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:🥣 Breakfast: Assorted Cereal
-DESCRIPTION:Breakfast: Assorted Cereal\nFruit: Fresh Apples\, Fresh Pears
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-18-lunch@school-meal-sync
-DTSTAMP:20261118T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:🍔 Lunch: Hamburger or Vegan Burger
-DESCRIPTION:Lunch: Hamburger or Vegan Burger\nVegetables: Salad Bar with Ki
- dney Beans\nFruit: Fresh Bananas\, Fresh Orange Wedges
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-19-breakfast@school-meal-sync
-DTSTAMP:20261119T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:🍞 Breakfast: Zucchini Bread Slice
-DESCRIPTION:Breakfast: Zucchini Bread Slice\nFruit: Fresh Bananas\, Fresh O
- range Wedges
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-19-lunch@school-meal-sync
-DTSTAMP:20261119T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:🍗 Lunch: Chicken Drumstick or Plant-Based Kickin' Tenders
-DESCRIPTION:Lunch: Chicken Drumstick or Plant-Based Kickin' Tenders\nVegeta
- bles: Salad Bar with Kidney Beans\, Mashed Potatoes\nFruit: Fresh Apples\,
-  Fresh Pears\nGrains: Whole-Grain Artisan Roll
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-20-breakfast@school-meal-sync
-DTSTAMP:20261120T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:🥪 Breakfast: Ham and Swiss Cheese Croissant
-DESCRIPTION:Breakfast: Ham and Swiss Cheese Croissant\nFruit: Fresh Apples\
- , Fresh Pears
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-20-lunch@school-meal-sync
-DTSTAMP:20261120T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:🍞 Lunch: Garlic Cheese French Bread
-DESCRIPTION:Lunch: Garlic Cheese French Bread\nVegetables: Baby Carrots\, C
- orn Niblets\nFruit: Fresh Apples\, Fresh Orange Wedges
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-23-no-school@school-meal-sync
-DTSTAMP:20261123T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:🏠 No School Meals: Thanksgiving Break
-CATEGORIES:No School
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-24-no-school@school-meal-sync
-DTSTAMP:20261124T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:🏠 No School Meals: Thanksgiving Break
-CATEGORIES:No School
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-25-no-school@school-meal-sync
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:🏠 No School Meals: Thanksgiving Break
-CATEGORIES:No School
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-no-school@school-meal-sync
-DTSTAMP:20261126T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:🏠 No School Meals: Thanksgiving Break
-CATEGORIES:No School
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-no-school@school-meal-sync
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:🏠 No School Meals: Thanksgiving Break
-CATEGORIES:No School
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-30-breakfast@school-meal-sync
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:🥣 Breakfast: Apple Oatmeal Bar
-DESCRIPTION:Breakfast: Apple Oatmeal Bar\nFruit: Unsweetened Applesauce Cup
- s\, Orange Tangerine Juice
-CATEGORIES:Breakfast
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-30-lunch@school-meal-sync
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:🍗 Lunch: Chicken Tenders or Plant-Based Kickin' Tenders
-DESCRIPTION:Lunch: Chicken Tenders or Plant-Based Kickin' Tenders\nVegetabl
- es: Salad Bar with Garbanzo Beans\nFruit: Fresh Apples\, Fresh Orange Wedg
- es\nGrains: Artisan Dinner Roll
-CATEGORIES:Lunch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-01-breakfast@school-meal-sync
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261201
@@ -1166,7 +291,7 @@ DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🫓 Lunch: Chicken and Cheese Quesadilla or Cheese Quesadilla
 DESCRIPTION:Lunch: Chicken and Cheese Quesadilla or Cheese Quesadilla\nVege
- tables: Salad Bar with Garbanzo Beans\nFruit: Fresh Bananas\, Fresh Pears
+ tables: Salad Bar with Garbanzo Beans\nFruit: Fresh Apples\, Fresh Pears
 CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1176,8 +301,7 @@ DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🥯 Breakfast: Whole Wheat Bagel
-DESCRIPTION:Breakfast: Whole Wheat Bagel\nFruit: Fresh Bananas\, Fresh Pear
- s
+DESCRIPTION:Breakfast: Whole Wheat Bagel\nFruit: Fresh Apples\, Fresh Pears
 CATEGORIES:Breakfast
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1294,6 +418,424 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🏠 No School Meals: Winter Break
 CATEGORIES:No School
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-no-school@school-meal-sync
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🏠 No School Meals: Winter Break
+CATEGORIES:No School
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-no-school@school-meal-sync
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:🏠 No School Meals: Winter Break
+CATEGORIES:No School
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-no-school@school-meal-sync
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:🏠 No School Meals: Professional Development Day
+CATEGORIES:No School
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-breakfast@school-meal-sync
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:🥣 Breakfast: Assorted Cereal
+DESCRIPTION:Breakfast: Assorted Cereal\nFruit: Unsweetened Raisins\, Unswee
+ tened Applesauce Cups\, Fruit Punch Juice
+CATEGORIES:Breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-lunch@school-meal-sync
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:🌯 Lunch: Bean & Cheese Burrito
+DESCRIPTION:Lunch: Bean & Cheese Burrito\nVegetables: Baby Carrots\, Corn N
+ iblets\nFruit: Fresh Bananas\, Fresh Apples\nGrains: Pretzel Goldfish
+CATEGORIES:Lunch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-breakfast@school-meal-sync
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🍞 Breakfast: Banana Bread Slice
+DESCRIPTION:Breakfast: Banana Bread Slice\nFruit: Fresh Bananas\, Fresh App
+ les
+CATEGORIES:Breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-lunch@school-meal-sync
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🍚 Lunch: Orange Chicken & Rice or Plant-Based Sweet & Sour Chik'
+ n with Rice
+DESCRIPTION:Lunch: Orange Chicken & Rice or Plant-Based Sweet & Sour Chik'n
+  with Rice\nVegetables: Salad Bar with Kidney Beans\nFruit: Fresh Pears\, 
+ Fresh Orange Wedges
+CATEGORIES:Lunch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-breakfast@school-meal-sync
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:🧁 Breakfast: Blueberry Muffin
+DESCRIPTION:Breakfast: Blueberry Muffin\nFruit: Fresh Pears\, Fresh Orange 
+ Wedges
+CATEGORIES:Breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-lunch@school-meal-sync
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:🍕 Lunch: Cheese Pizza Wedge or Pepperoni Pizza Wedge
+DESCRIPTION:Lunch: Cheese Pizza Wedge or Pepperoni Pizza Wedge\nVegetables:
+  Salad Bar with Kidney Beans\nFruit: Fresh Apples\, Fresh Orange Wedges
+CATEGORIES:Lunch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-breakfast@school-meal-sync
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:🧇 Breakfast: Vanilla Liege Waffle
+DESCRIPTION:Breakfast: Vanilla Liege Waffle\nFruit: Fresh Apples\, Fresh Or
+ ange Wedges
+CATEGORIES:Breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-lunch@school-meal-sync
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:🍔 Lunch: Breaded Chicken Burger or Rebellyous Kickin' Sandwich (
+ Plant-based)
+DESCRIPTION:Lunch: Breaded Chicken Burger or Rebellyous Kickin' Sandwich (P
+ lant-based)\nVegetables: Salad Bar with Garbanzo Beans\, Potatoes Wedges\n
+ Fruit: Fresh Apples\, Fresh Pears
+CATEGORIES:Lunch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-breakfast@school-meal-sync
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:🥪 Breakfast: Ham and Swiss Cheese Croissant
+DESCRIPTION:Breakfast: Ham and Swiss Cheese Croissant\nFruit: Fresh Apples\
+ , Fresh Pears
+CATEGORIES:Breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-lunch@school-meal-sync
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:🍝 Lunch: Mac & Cheese or Hot Dog
+DESCRIPTION:Lunch: Mac & Cheese or Hot Dog\nVegetables: Salad Bar with Garb
+ anzo Beans\nFruit: Fresh Orange Wedges\, Fresh Apples
+CATEGORIES:Lunch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-13-breakfast@school-meal-sync
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:🥣 Breakfast: Assorted Cereal
+DESCRIPTION:Breakfast: Assorted Cereal\nFruit: Fresh Orange Wedges\, Fresh 
+ Apples
+CATEGORIES:Breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-13-lunch@school-meal-sync
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:🫓 Lunch: Bean and Cheese Pupusa or Birria and Cheese Pupusa
+DESCRIPTION:Lunch: Bean and Cheese Pupusa or Birria and Cheese Pupusa\nVege
+ tables: Baby Carrots\, Corn Niblets\nFruit: Fresh Bananas\, Fresh Pears
+CATEGORIES:Lunch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-breakfast@school-meal-sync
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:🧁 Breakfast: Sunrise Muffin
+DESCRIPTION:Breakfast: Sunrise Muffin\nFruit: Fresh Bananas\, Fresh Pears
+CATEGORIES:Breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-lunch@school-meal-sync
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:🍽️ Lunch: Cheese Lasagna
+DESCRIPTION:Lunch: Cheese Lasagna\nVegetables: Salad Bar with Garbanzo Bean
+ s\nFruit: Fresh Apples\, Fresh Orange Wedges
+CATEGORIES:Lunch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-breakfast@school-meal-sync
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🍦 Breakfast: Vanilla Yogurt and Granola
+DESCRIPTION:Breakfast: Vanilla Yogurt and Granola\nFruit: Fresh Apples\, Fr
+ esh Orange Wedges
+CATEGORIES:Breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-lunch@school-meal-sync
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🍞 Lunch: Cheese Breadsticks
+DESCRIPTION:Lunch: Cheese Breadsticks\nVegetables: Salad Bar with Garbanzo 
+ Beans\nFruit: Fresh Orange Wedges\, Fresh Apples
+CATEGORIES:Lunch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-no-school@school-meal-sync
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:🏠 No School Meals: Martin Luther King Jr. Day
+CATEGORIES:No School
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19-breakfast@school-meal-sync
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:🍞 Breakfast: Lemon Breakfast Bread
+DESCRIPTION:Breakfast: Lemon Breakfast Bread\nFruit: Fresh Orange Wedges\, 
+ Fresh Apples
+CATEGORIES:Breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19-lunch@school-meal-sync
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:🍔 Lunch: Hamburger or Vegan Burger
+DESCRIPTION:Lunch: Hamburger or Vegan Burger\nVegetables: Salad Bar with Ki
+ dney Beans\nFruit: Fresh Orange Wedges\, Fresh Pears
+CATEGORIES:Lunch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-breakfast@school-meal-sync
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:🥣 Breakfast: Assorted Cereal
+DESCRIPTION:Breakfast: Assorted Cereal\nFruit: Fresh Orange Wedges\, Fresh 
+ Pears
+CATEGORIES:Breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-lunch@school-meal-sync
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:🍽️ Lunch: Black Bean & Cheese Empanada or Chicken Enchilada Em
+ panada
+DESCRIPTION:Lunch: Black Bean & Cheese Empanada or Chicken Enchilada Empana
+ da\nVegetables: Baby Carrots\, Corn Niblets\nFruit: Fresh Bananas\, Fresh 
+ Apples\nGrains: Tortilla Chips
+CATEGORIES:Lunch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21-breakfast@school-meal-sync
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:🥣 Breakfast: Strawberry Oatmeal Bar
+DESCRIPTION:Breakfast: Strawberry Oatmeal Bar\nFruit: Fresh Bananas\, Fresh
+  Apples
+CATEGORIES:Breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21-lunch@school-meal-sync
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:🍚 Lunch: Teriyaki Chicken & Rice or Plant-Based Teriyaki Chik'n 
+ with Rice
+DESCRIPTION:Lunch: Teriyaki Chicken & Rice or Plant-Based Teriyaki Chik'n w
+ ith Rice\nVegetables: Salad Bar with Kidney Beans\nFruit: Fresh Apples\, F
+ resh Orange Wedges
+CATEGORIES:Lunch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-breakfast@school-meal-sync
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:🥯 Breakfast: Whole Wheat Bagel
+DESCRIPTION:Breakfast: Whole Wheat Bagel\nFruit: Fresh Apples\, Fresh Orang
+ e Wedges
+CATEGORIES:Breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-lunch@school-meal-sync
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:🍞 Lunch: Garlic Cheese French Bread
+DESCRIPTION:Lunch: Garlic Cheese French Bread\nVegetables: Salad Bar with K
+ idney Beans\nFruit: Fresh Orange Wedges\, Fresh Pears
+CATEGORIES:Lunch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-breakfast@school-meal-sync
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:🧇 Breakfast: Maple Belgian Waffle
+DESCRIPTION:Breakfast: Maple Belgian Waffle\nFruit: Fresh Oranges\, Fresh P
+ ears
+CATEGORIES:Breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-lunch@school-meal-sync
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:🍗 Lunch: Chicken Tenders or Plant-Based Kickin' Tenders
+DESCRIPTION:Lunch: Chicken Tenders or Plant-Based Kickin' Tenders\nVegetabl
+ es: Salad Bar with Garbanzo Beans\nFruit: Fresh Apples\, Fresh Pears\nGrai
+ ns: Pretzel Goldfish
+CATEGORIES:Lunch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-26-breakfast@school-meal-sync
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:🥪 Breakfast: Egg & Cheese English Muffin Sandwich
+DESCRIPTION:Breakfast: Egg & Cheese English Muffin Sandwich\nFruit: Fresh A
+ pples\, Fresh Pears\nMisc.: Mozzarella String Cheese
+CATEGORIES:Breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-26-lunch@school-meal-sync
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:🍽️ Lunch: Meatball Sub or Meatless Meatball Sub
+DESCRIPTION:Lunch: Meatball Sub or Meatless Meatball Sub\nVegetables: Salad
+  Bar with Garbanzo Beans\nFruit: Fresh Orange Wedges\, Fresh Apples
+CATEGORIES:Lunch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-27-breakfast@school-meal-sync
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:🥣 Breakfast: Assorted Cereal
+DESCRIPTION:Breakfast: Assorted Cereal\nFruit: Fresh Orange Wedges\, Fresh 
+ Apples
+CATEGORIES:Breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-27-lunch@school-meal-sync
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:🌮 Lunch: Roasted Potato and Cheese Taquito
+DESCRIPTION:Lunch: Roasted Potato and Cheese Taquito\nVegetables: Baby Carr
+ ots\, Corn Niblets\, Mild Salsa\nFruit: Fresh Bananas\, Fresh Pears
+CATEGORIES:Lunch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-breakfast@school-meal-sync
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:🧁 Breakfast: Banana Muffin
+DESCRIPTION:Breakfast: Banana Muffin\nFruit: Fresh Bananas\, Fresh Pears
+CATEGORIES:Breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-lunch@school-meal-sync
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:🍝 Lunch: Pesto Pasta with Chicken or Pesto Pasta
+DESCRIPTION:Lunch: Pesto Pasta with Chicken or Pesto Pasta\nVegetables: Sal
+ ad Bar with Garbanzo Beans\nFruit: Fresh Apples\, Fresh Orange Wedges
+CATEGORIES:Lunch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-breakfast@school-meal-sync
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:🍦 Breakfast: Vanilla Yogurt and Granola
+DESCRIPTION:Breakfast: Vanilla Yogurt and Granola\nFruit: Fresh Apples\, Or
+ ange Tangerine Juice
+CATEGORIES:Breakfast
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-lunch@school-meal-sync
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:🍕 Lunch: Pepperoni Pizza Calzone or Cheese Pizza Calzone
+DESCRIPTION:Lunch: Pepperoni Pizza Calzone or Cheese Pizza Calzone\nVegetab
+ les: Salad Bar with Garbanzo Beans\nFruit: Fresh Orange Wedges\, Fresh Pea
+ rs
+CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
