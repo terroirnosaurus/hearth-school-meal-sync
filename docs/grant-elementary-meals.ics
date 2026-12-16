@@ -622,7 +622,7 @@ DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:🍞 Lunch: Cheese Breadsticks
 DESCRIPTION:Lunch: Cheese Breadsticks\nVegetables: Salad Bar with Garbanzo 
- Beans\nFruit: Fresh Orange Wedges\, Fresh Apples
+ Beans\nFruit: Fresh Apples\, Fresh Pears
 CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -641,8 +641,8 @@ DTSTAMP:20270119T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:🍞 Breakfast: Lemon Breakfast Bread
-DESCRIPTION:Breakfast: Lemon Breakfast Bread\nFruit: Fresh Orange Wedges\, 
- Fresh Apples
+DESCRIPTION:Breakfast: Lemon Breakfast Bread\nFruit: Fresh Apples\, Fresh P
+ ears
 CATEGORIES:Breakfast
 TRANSP:TRANSPARENT
 END:VEVENT
