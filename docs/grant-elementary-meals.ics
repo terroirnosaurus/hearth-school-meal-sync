@@ -653,7 +653,7 @@ DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:🍔 Lunch: Hamburger or Vegan Burger
 DESCRIPTION:Lunch: Hamburger or Vegan Burger\nVegetables: Salad Bar with Ki
- dney Beans\nFruit: Fresh Orange Wedges\, Fresh Pears
+ dney Beans\nFruit: Fresh Orange Wedges\, Kiwi
 CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -663,8 +663,7 @@ DTSTAMP:20270120T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:🥣 Breakfast: Assorted Cereal
-DESCRIPTION:Breakfast: Assorted Cereal\nFruit: Fresh Orange Wedges\, Fresh 
- Pears
+DESCRIPTION:Breakfast: Assorted Cereal\nFruit: Fresh Orange Wedges\, Kiwi
 CATEGORIES:Breakfast
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -700,8 +699,8 @@ DTEND;VALUE=DATE:20270122
 SUMMARY:🍚 Lunch: Teriyaki Chicken & Rice or Plant-Based Teriyaki Chik'n 
  with Rice
 DESCRIPTION:Lunch: Teriyaki Chicken & Rice or Plant-Based Teriyaki Chik'n w
- ith Rice\nVegetables: Salad Bar with Kidney Beans\nFruit: Fresh Apples\, F
- resh Orange Wedges
+ ith Rice\nVegetables: Salad Bar with Kidney Beans\nFruit: Fresh Orange Wed
+ ges\, Fresh Pears
 CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -711,8 +710,8 @@ DTSTAMP:20270122T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:🥯 Breakfast: Whole Wheat Bagel
-DESCRIPTION:Breakfast: Whole Wheat Bagel\nFruit: Fresh Apples\, Fresh Orang
- e Wedges
+DESCRIPTION:Breakfast: Whole Wheat Bagel\nFruit: Fresh Orange Wedges\, Fres
+ h Pears
 CATEGORIES:Breakfast
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -723,7 +722,7 @@ DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:🍞 Lunch: Garlic Cheese French Bread
 DESCRIPTION:Lunch: Garlic Cheese French Bread\nVegetables: Salad Bar with K
- idney Beans\nFruit: Fresh Orange Wedges\, Fresh Pears
+ idney Beans\nFruit: Fresh Apples\, Mandarin Oranges
 CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -733,8 +732,8 @@ DTSTAMP:20270125T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:🧇 Breakfast: Maple Belgian Waffle
-DESCRIPTION:Breakfast: Maple Belgian Waffle\nFruit: Fresh Oranges\, Fresh P
- ears
+DESCRIPTION:Breakfast: Maple Belgian Waffle\nFruit: Fresh Apples\, Mandarin
+  Oranges
 CATEGORIES:Breakfast
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -745,8 +744,8 @@ DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:🍗 Lunch: Chicken Tenders or Plant-Based Kickin' Tenders
 DESCRIPTION:Lunch: Chicken Tenders or Plant-Based Kickin' Tenders\nVegetabl
- es: Salad Bar with Garbanzo Beans\nFruit: Fresh Apples\, Fresh Pears\nGrai
- ns: Pretzel Goldfish
+ es: Salad Bar with Garbanzo Beans\nFruit: Fresh Apples\, Kiwi\nGrains: Pre
+ tzel Goldfish
 CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -757,7 +756,7 @@ DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:🥪 Breakfast: Egg & Cheese English Muffin Sandwich
 DESCRIPTION:Breakfast: Egg & Cheese English Muffin Sandwich\nFruit: Fresh A
- pples\, Fresh Pears\nMisc.: Mozzarella String Cheese
+ pples\, Kiwi\nMisc.: Mozzarella String Cheese
 CATEGORIES:Breakfast
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -768,7 +767,7 @@ DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:🍽️ Lunch: Meatball Sub or Meatless Meatball Sub
 DESCRIPTION:Lunch: Meatball Sub or Meatless Meatball Sub\nVegetables: Salad
-  Bar with Garbanzo Beans\nFruit: Fresh Orange Wedges\, Fresh Apples
+  Bar with Garbanzo Beans\nFruit: Fresh Orange Wedges\, Fresh Pears
 CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -779,7 +778,7 @@ DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:🥣 Breakfast: Assorted Cereal
 DESCRIPTION:Breakfast: Assorted Cereal\nFruit: Fresh Orange Wedges\, Fresh 
- Apples
+ Pears
 CATEGORIES:Breakfast
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -790,7 +789,7 @@ DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:🌮 Lunch: Roasted Potato and Cheese Taquito
 DESCRIPTION:Lunch: Roasted Potato and Cheese Taquito\nVegetables: Baby Carr
- ots\, Corn Niblets\, Mild Salsa\nFruit: Fresh Bananas\, Fresh Pears
+ ots\, Corn Niblets\, Mild Salsa\nFruit: Fresh Bananas\, Fresh Apples
 CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -800,7 +799,7 @@ DTSTAMP:20270128T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:🧁 Breakfast: Banana Muffin
-DESCRIPTION:Breakfast: Banana Muffin\nFruit: Fresh Bananas\, Fresh Pears
+DESCRIPTION:Breakfast: Banana Muffin\nFruit: Fresh Bananas\, Fresh Apples
 CATEGORIES:Breakfast
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -811,7 +810,7 @@ DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:🍝 Lunch: Pesto Pasta with Chicken or Pesto Pasta
 DESCRIPTION:Lunch: Pesto Pasta with Chicken or Pesto Pasta\nVegetables: Sal
- ad Bar with Garbanzo Beans\nFruit: Fresh Apples\, Fresh Orange Wedges
+ ad Bar with Garbanzo Beans\nFruit: Fresh Orange Wedges\, Fresh Pears
 CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -821,8 +820,8 @@ DTSTAMP:20270129T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:🍦 Breakfast: Vanilla Yogurt and Granola
-DESCRIPTION:Breakfast: Vanilla Yogurt and Granola\nFruit: Fresh Apples\, Or
- ange Tangerine Juice
+DESCRIPTION:Breakfast: Vanilla Yogurt and Granola\nFruit: Fresh Orange Wedg
+ es\, Fresh Pears\, Orange Tangerine Juice
 CATEGORIES:Breakfast
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -833,8 +832,7 @@ DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:🍕 Lunch: Pepperoni Pizza Calzone or Cheese Pizza Calzone
 DESCRIPTION:Lunch: Pepperoni Pizza Calzone or Cheese Pizza Calzone\nVegetab
- les: Salad Bar with Garbanzo Beans\nFruit: Fresh Orange Wedges\, Fresh Pea
- rs
+ les: Salad Bar with Garbanzo Beans\nFruit: Fresh Apples\, Mandarin Oranges
 CATEGORIES:Lunch
 TRANSP:TRANSPARENT
 END:VEVENT
